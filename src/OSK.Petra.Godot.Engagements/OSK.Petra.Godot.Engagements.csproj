@@ -3,12 +3,12 @@
 	<PropertyGroup>
 		<TargetFramework>net8.0</TargetFramework>
 
-		<Description>Provides an implementation for configuration and related data structures for Acquisition items, tech, tech trees, etc. for use within Godot</Description>
-		<PackageTags>OpenSourceKingdom, OpenSource, Petra, Game, Framework, Suite, Tool, Tech, Tree, Upgrade, Path, Acquire, Acquisition, Item, Provision, Definition, Godot</PackageTags>
-		<Title>OSK.Petra.Godot.Acquisitions</Title>
+		<Description>Provides an implementation for engagement damage evaluators for damage sources and mitigators within godot</Description>
+		<PackageTags>OpenSourceKingdom, OpenSource, Petra, Game, Framework, Suite, Tool, Engagement, Battle, Combat, Damage, Evaluate, Mitigator, Evaluation, Armor, Protection, Shield, RPG, Roleplay, Scenario, Godot</PackageTags>
+		<Title>OSK.Petra.Godot.Engagements</Title>
 		<Authors>BlankDev117</Authors>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
-		<RepositoryUrl>https://github.com/OpenSourceKingdom/OSK.Petra.Godot.Acquisitions</RepositoryUrl>
+		<RepositoryUrl>https://github.com/OpenSourceKingdom/OSK.Petra.Godot.Engagements</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
@@ -25,8 +25,7 @@
 		<None Include="..\OSK.Petra.Godot.targets" Pack="true" PackagePath="buildTransitive\$(MSBuildProjectName).targets" />
 	</ItemGroup>
 	<ItemGroup>
-	  <PackageReference Include="OSK.Petra.Engagements" Version="0.1.0-beta007" />
-	  <PackageReference Include="OSK.Petra.Godot.Primitives" Version="0.4.0-beta002" />
+	  <PackageReference Include="OSK.Petra.Engagements" Version="0.1.0" />
 	</ItemGroup>
 
 </Project>

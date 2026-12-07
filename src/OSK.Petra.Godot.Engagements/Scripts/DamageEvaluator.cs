@@ -8,6 +8,9 @@ using System.Linq;
 
 namespace OSK.Petra.Godot.Engagements.Scripts;
 
+/// <summary>
+/// Provides an implementation for a damage evaluator that can be configured via the Godot editor
+/// </summary>
 [GlobalClass]
 public partial class DamageEvaluator : Node, IDamageEvaluator
 {
@@ -22,6 +25,7 @@ public partial class DamageEvaluator : Node, IDamageEvaluator
 
     #region Godot Overrides
 
+    /// <inheritdoc/>
     public override void _EnterTree()
     {
         if (_damageEffectivenessDefinition is null)
@@ -31,7 +35,7 @@ public partial class DamageEvaluator : Node, IDamageEvaluator
 
         _effectivenessLookup = _damageEffectivenessDefinition.EffectivenessEntries?.ToDictionary(
             entry => entry.SourceTypeId,
-            entry => (entry.DefaultEffectiveness?.Value, entry.MitigatorEffectivnessCollection.ToDictionary(m => m.MitigatorTypeId, m => m.Effectiveness)))
+            entry => (entry.DefaultEffectiveness?.Value, entry.MitigatorEffectivnessCollection.ToDictionary(m => m.MitigatorTypeId, m => m.DamageEffectiveness)))
             ?? [];
     }
 
